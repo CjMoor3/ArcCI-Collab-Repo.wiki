@@ -10,7 +10,7 @@ The package manager we will be using to set up our environment is Anaconda, to i
 
 ## Step 2: Set up environment
 
-To start setting up the environment you will need the environment.yml file from the git repository. Once you have obtained the environment.yml file, open a conda prompt or terminal session and navigate to the directory containing the environment.yml file. Once you have navigated to the directory containing the environment.yml you can install the environment by running `conda env create -f environment.yml` in your terminal session.
+To start setting up the environment you will need the environment.yml file from the git repository. Once you have obtained the environment.yml file, open a conda prompt or terminal session and navigate to the directory containing the environment.yml file. Once you have navigated to the directory containing the environment.yml you can create the environment by running `conda env create -f environment.yml --name myEnvironmentName` in your terminal session, and then install the environment in ipykernel by using the command `python -m ipykernel install --user --name myEnvironmentName --display-name "Python (myEnvironmentName)"`.
 
 ## Step 3: Compiling Cython
 
