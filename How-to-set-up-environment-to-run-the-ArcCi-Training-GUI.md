@@ -11,8 +11,11 @@ The package manager we will be using to set up our environment is Anaconda, to i
 ## Step 2: Set up environment
 
 To start setting up the environment you will need the environment.yml file from the git repository. Once you have obtained the environment.yml file, open a conda prompt or terminal session and navigate to the directory containing the environment.yml file. Once you have navigated to the directory containing the environment.yml you can create the environment by running
+
 `conda env create -f environment.yml --name myEnvironmentName` 
+
 in your terminal session. If you plan on using and IDE such as Visual Studio Code, the environment should work from here, but if you would like to use the built in Jupyter Notebook, you will need to install the environment in to ipykernel. You can do this by running the following command
+
 `python -m ipykernel install --user --name myEnvironmentName --display-name "Python (myEnvironmentName)"`.
 
 ## Step 3: Extracting Cython
