@@ -14,6 +14,6 @@ To start setting up the environment you will need the environment.yml file from 
 
 ## Step 3: Compiling Cython
 
-A small amount of the ArcCi Training GUIs code is in Cython, since Cython needs to be built, you will need to build the Cython code manually. To build the Cython code navigate to the lib directory in your cloned repository, once in the lib directory run the command `python setup.py built_ext --inplace`
+A small amount of the ArcCi Training GUIs code is in Cython, since Cython needs to be built, you will need to build the Cython code manually. To build the Cython code navigate to the lib directory in your cloned repository, once in the lib directory run the command `python setup.py build_ext --inplace`
 
 And with that the ArcCi Training GUI has all of the dependencies it needs to run. From here you may launch the Jupyter notebook in your IDE of choice, and run it accordingly.
