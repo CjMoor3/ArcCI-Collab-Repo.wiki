@@ -30,8 +30,8 @@ With that the required files to run the ArcCi Training GUI are in place, just st
 
 ## Step 4: Running the Program
 
-To run the program, start by opening the Anaconda prompt, and activate the environment you created by running the following command.
+To run the program, start by opening the Anaconda prompt, and activate the environment you created by running the following commands.
 
-`activate ArcGui`, and then `jupyter notebook`
+`activate ArcGui` and then `jupyter notebook`
 
 Finally, when prompted with the jupyter notebook home screen, open the file ArcCI_Training_Gui.ipynb, and run all cells.
