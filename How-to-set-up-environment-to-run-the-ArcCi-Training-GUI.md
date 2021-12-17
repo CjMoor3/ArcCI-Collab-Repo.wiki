@@ -18,7 +18,7 @@ To start setting up the environment you will need the environment.yml file from 
 
 Now the environment is fully installed, but there is one more step. You must install the environment on ipykernel for the Jupyter notebook to run properly. To do this use the following command.
 
-`python -m ipykernel install --user --display-name "Python (ArcGui)"`.
+`python -m ipykernel install --user --name ArcGui --display-name "Python (ArcGui)"`.
 
 Now the environment has been installed on ipykernel.
 
