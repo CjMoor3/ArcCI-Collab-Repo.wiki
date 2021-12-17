@@ -27,3 +27,11 @@ Now the environment has been installed on ipykernel.
 Some of the ArcCi Training GUI is coded in Cython, due to this you will need to extract the appropriate compiled Cython code. To extract the Cython code navigate to the environment/ directory, and then navigate to the folder for your respective operating system, currently there is only support for Windows and Linux based machines. Once in the directory for your respective operating system, move all of the contents in to the lib/ directory. For example if you are on Windows, you will navigate to environment/Windows/ and extract the contents from that directory to the lib/ directory.
 
 With that the required files to run the ArcCi Training GUI are in place, just start up your preferred IDE or Jupyter Notebook and run the .ipynb.
+
+## Step 4: Running the Program
+
+To run the program, start by opening the Anaconda prompt, and activate the environment you created by running the following command.
+
+`activate ArcGui`, and then `jupyter notebook`
+
+Finally, when prompted with the jupyter notebook home screen, open the file ArcCI_Training_Gui.ipynb, and run all cells.
