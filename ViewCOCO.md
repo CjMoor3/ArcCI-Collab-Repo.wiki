@@ -6,6 +6,8 @@ Below I will be explaining how the ViewCOCO GUI works and how to get the most ou
 
 ## Anatomy of the ViewCOCO GUI
 
+
+
 The ViewCOCO GUI has many buttons, most of which are not self-explanatory, therefore below I will address each button and their function in the GUI accordingly. 
 
 ### Left Button Panel
