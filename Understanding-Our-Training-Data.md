@@ -5,25 +5,25 @@ Our dataset will be stored in the COCO (Common Objects in Context) format. On th
 COCO file objects are .json files divided into two dictionaries- images and annotations. The "images" dictionary holds data pertaining to the images used in manual classification, and "annotations" contains the segmentation masks created from those images in the classification process. Both dictionaries have unique data keys which will be discussed below.
 
 
-## Images
+## "images"
 
-Images is the first sub-dictionary of the data set. The images dictionary contains all the data necessary in identifying which images have been segmented, and helps to link segment data to image data. 
+The "images" dictionary holds the file name, size, and identification number of images used in the classification process so that we can link our classification masks.
 
-### file_name
+### "file_name"
 
-`file_name` is the first key in the images dictionaries, the file_name key is passed the file name of the image that is segmented, when the data is first saved. The format for the file name of the image is standardized and is generated when the image is first cropped, each image should start with `img-` followed by a 36 character long UUID (Universally Unique ID), an example would be `img-b3149ee7-7385-49c2-a468-6eae94b812df`
+"file_name" is the first key in the images dictionary. When data is saved, all images used to create annotations will be appended to the images dictionary starting with that image's file name. Each image is given a standardized file name that starts with "img-" and is followed by the images corresponding Universally Unique ID (UUID), and the images file extension. The UUID present in the image file name should be identical to the "id" data key in the images dictionary as they are the same.
 
-### height, width
+### "height", "width"
 
-`height` and `width` are the next two keys in the dictionaries, each one is passed the images respective height, and width at the time of segmenting and saving data.
+"height" and "width" describe the height and width of each image in terms of pixels. In our Instructions section, we describe why these data keys are important; we should only use data where the images are resized to 256x256 pixels to optimize the accuracy of our data.
 
-### id
+### "id"
 
-The `id` key is the last key in the image dictionaries and it stores the UUID of the image. This value is used to link the images to the segment dictionaries that will be expanded upon below.
+The "id" key is the last key in the image dictionaries and it stores the UUID of the image. This value is present in its corresponding image's file name and is used to link images to the annotations created from them. The "id" key in the "annotations" dictionary should also be identical to this value.
 
-## Annotation
+## "annotations"
 
-Annotation is the second sub-dictionary and contains all of the data for the segments, the segments are stored as dictionaries, with multiple pieces of data required per segment. Due to this each dictionary in this sub-dictionary will contain multiple keys, but each dictionary still remains as only one segment of an image.
+Annotations are created when a user chooses to press a classification button while a segment is selected-
 
 ### id
 
