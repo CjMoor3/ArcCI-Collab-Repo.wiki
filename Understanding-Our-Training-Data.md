@@ -1,4 +1,4 @@
-# Arc-CI Training Data
+# Arc-CI Training Data (COCO Format)
 
 Our dataset will be stored in the COCO (Common Objects in Context) format. On this page, we will explain the organizational structure of COCO and describe how it is relevant to using this module.
 
