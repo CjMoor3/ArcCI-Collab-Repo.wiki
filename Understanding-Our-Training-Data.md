@@ -1,14 +1,9 @@
-# The Data set
+# Arc-CI Training Data
 
-Our data set will be stored in the COCO (Common Objects in Context) data set format, on this page we will document aspects of the data set, and explain how they are used to store our data.
+Our dataset will be stored in the COCO (Common Objects in Context) format. On this page, we will explain the organizational structure of COCO and describe how it is relevant to using this module.
 
-## Dictionaries
+COCO file objects are .json files divided into two dictionaries- images and annotations. The "images" dictionary holds data pertaining to the images used in manual classification, and "annotations" contains the segmentation masks created from those images in the classification process. Both dictionaries have unique data keys which will be discussed below.
 
-The COCO data set format is contained in .json files, and consists of many nested dictionaries. A dictionary is a way to store data using keys to refer to a value as opposed to an index. An example of a dictionary is shown below.
-
-`{"Name": "Brian", "Age": 24}`
-
-The data set starts with a main dictionary, with three keys in it, each containing a list of dictionaries. These lists will be referred to as sub-dictionaries, and will be explained in more detail below. 
 
 ## Images
 
