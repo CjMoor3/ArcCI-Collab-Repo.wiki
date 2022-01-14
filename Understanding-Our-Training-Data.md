@@ -15,7 +15,7 @@ The "images" dictionary holds the file name, size, and identification number of 
 
 ### "height", "width"
 
-"height" and "width" describe the height and width of each image in terms of pixels. In our Instructions section, we describe why these data keys are important; we should only use data where the images are resized to 256x256 pixels to optimize the accuracy of our data.
+"height" and "width" describe the height and width of each image in terms of pixels. In our "Using the ArcCI Training GUI" section of this wiki, we describe why these data keys are important; we should only use data where the images are resized to 256x256 pixels to optimize the accuracy of our data.
 
 ### "id"
 
