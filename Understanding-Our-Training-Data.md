@@ -23,24 +23,30 @@ The "id" key is the last key in the image dictionaries and it stores the UUID of
 
 ## "annotations"
 
-Annotations are created when a user chooses to press a classification button while a segment is selected-
+Annotations are created when a user chooses to press a classification button while a segment is selected. The program then "annotates" the selected segment by marking it as the class that corresponds to the button pressed by the user. Image masks used for training deep learning models, along with data necessary to keep our dataset organized and uniform can be found here.
 
-### id
+### "id"
 
-`id` is the first key in the annotation dictionaries and stores number for the current segment. 
 
-### image_id
 
-`image_id` is the second key in the annotation dictionaries and is used to store the UUID for the image this segment belongs to.
+### "image_id"
 
-### category_id
+This value should correspond to the "id" of the image used to make the respective annotations in the "annotations" dictionary.
 
-`category_id` is the third key in the annotation dictionaries and is used to store the classification value for this segment, this value is used by the algorithm to determine what kind of segment this is.
+### "category_id"
 
-### segmentation
+This key corresponds to the class value of the class attribute to each given segment.
+- Snow/Ice
+- Thin Ice
+- Submerged Ice
+- Shadow
+- Water
+- Melt Pond
 
-`segmentation` is the fourth key in the annotation dictionaries and actually contains a small dictionary with two values. The two values are `size`, and `counts`. 
+### "segmentation"
 
-`size` is the first key and contains the width and height of the image in tuple format such as `(width, height)` 
+This key is a nested dictionary with two sub-keys: "counts" and "size"
 
-`counts` is the second key and contains the data determining the size and position of the segments. The data to do this is stored in an RLE (Run Length Encoding), the way 
+"size" is the x,y pixel size of the image used to make this segment- it should always be [256, 256] 
+
+"counts" Each segment mask data object is encoded by run length  and stored in this dictionary. See this resource to learn more about run-length encoding (RLE). (https://iq.opengenus.org/run-length-encoding/) 
