@@ -1,4 +1,4 @@
 # Overview
 The Arc-CI Deep Learning Training GUI is designed with the purpose of providing all the tools necessary for the manual creation of training data that is both consistently optimal for use in deep learning, and easy to produce in large quantities. The GUI offers the ability to re-size, re-scale, re-segment, and crop images to produce an image library with uniform clarity and an ideal size for training samples. Images of size 256x256 pixels are ideal for use with convolutional neural networks ([Rukundo 2021](https://www.researchgate.net/publication/353511454_EFFECTS_OF_IMAGE_SIZE_ON_DEEP_LEARNING)), and the GUI provides an “Auto Button” to grant the user instant access to the perfect re-sizing parameters to create a 256x256 image. 
-
-#
+![](file:///C:/Users/colto/OneDrive/Pictures/Capture.PNG)
+# 
