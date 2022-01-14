@@ -1,5 +1,15 @@
-# Overview
-![](file:///C:/Users/colto/OneDrive/Pictures/Capture.PNG)
-The Arc-CI Deep Learning Training GUI is designed with the purpose of providing all the tools necessary for the manual creation of training data that is both consistently optimal for use in deep learning, and easy to produce in large quantities. The GUI offers the ability to re-size, re-scale, re-segment, and crop images to produce an image library with uniform clarity and an ideal size for training samples. Images of size 256x256 pixels are ideal for use with convolutional neural networks ([Rukundo 2021](https://www.researchgate.net/publication/353511454_EFFECTS_OF_IMAGE_SIZE_ON_DEEP_LEARNING)), and the GUI provides an “Auto Button” to grant the user instant access to the perfect re-sizing parameters to create a 256x256 image. 
+# Indepth Overview
+The Arc-CI Deep Learning Training GUI is designed with the purpose of providing all the tools necessary for the manual creation of training data that is both consistently optimal for use in deep learning, and easy to produce in large quantities. The GUI offers the ability to re-size, re-scale, re-segment, and crop images to produce an image library with uniform clarity and an ideal size for training samples. Images of size 256x256 pixels are ideal for use with convolutional neural networks ([Rukundo 2021](https://www.researchgate.net/publication/353511454_EFFECTS_OF_IMAGE_SIZE_ON_DEEP_LEARNING)), and the GUI provides an “Auto Button” to grant the user instant access to the perfect re-sizing parameters to create a 256x256 image.
+ 
+The GUI has two viewing windows – the one on the left is known as the “Image Window” where the uploaded image is displayed, and the one on the right is known as the “Classification Window” where automatically drawn image segments are shown, and segments can be chosen and classified. The square on the Image Window2 is called the “Zoom Window” and it covers the area that is displayed on the Classification Window. The Zoom Window also provides the boundaries for how an image will be cropped when the Crop Image Button6 is pressed. Pressing the “Auto Button” that is adjacent to the Zoom Sliders will fix this square to be 256x256 pixels, and we can tell when this is the case because the Zoom Window3 will turn from red to blue. This also highlights the necessity of checking the Classification Window to ensure the potential cropped images provide clear and distinguishable features to be evaluated and classified manually.
 
-# 
+
+TODO: ADD IMAGES OF TRAINING GUI
+
+
+# Training Data Creation Process
+While the process of image cropping and classification can be done in any order to achieve quality results, it is recommended that the process of data collection be split up into two distinct phases. The first of which we call the “Image Cropping Phase” involves cropping as many high-quality 256x256 image samples as possible from a given image, and then moving on to the next image to do the same. The second we call the “Classification Phase” and it involves using the 256x256 images created in the Cropping Phase to create segmentation masks for training by re-drawing image segments to be as distinct as possible, and then classifying those segments with the Classification Buttons. Understanding these tasks as independent provides the ability to delegate image cropping to a team member while another team member classifies segments on cropped images- saving an immense amount of time and allowing for the creation of many high-quality samples as a result.
+
+# Image Cropping Phase
+
+# Segment Classification Phase
