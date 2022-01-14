@@ -2,7 +2,7 @@
 
 Our dataset will be stored in the COCO (Common Objects in Context) format. On this page, we will explain the organizational structure of COCO and describe how it is relevant to using this module.
 
-COCO file objects are .json files divided into two dictionaries- images and annotations. The "images" dictionary holds data pertaining to the images used in manual classification, and "annotations" contains the segmentation masks created from those images in the classification process. Both dictionaries have unique data keys which will be discussed below.
+COCO file objects are .json files divided into two dictionaries- images and annotations. The "images" dictionary holds data pertaining to the images used in manual classification, and "annotations" contain the segmentation masks created from those images in the classification process. Both dictionaries have unique data keys which will be discussed below.
 
 
 ## "images"
@@ -27,7 +27,7 @@ Annotations are created when a user chooses to press a classification button whi
 
 ### "id"
 
-
+When an image's segmentation parameters are set in the training GUI, the program counts the segments in the image and attributes each segment an id out of the total number of segments that the image has. If an image has n segments, each segment will be given a number starting at 0 and ending with n. This number appears here in the training data once segments are classified or saved.
 
 ### "image_id"
 
@@ -36,12 +36,12 @@ This value should correspond to the "id" of the image used to make the respectiv
 ### "category_id"
 
 This key corresponds to the class value of the class attribute to each given segment.
-- Snow/Ice
-- Thin Ice
-- Submerged Ice
-- Shadow
-- Water
-- Melt Pond
+- Water               0
+- Thin Ice            1
+- Shadow              2
+- Submerged Ice       3
+- Snow/Ice            4
+- Melt Pond           5
 
 ### "segmentation"
 
@@ -49,4 +49,4 @@ This key is a nested dictionary with two sub-keys: "counts" and "size"
 
 "size" is the x,y pixel size of the image used to make this segment- it should always be [256, 256] 
 
-"counts" Each segment mask data object is encoded by run length  and stored in this dictionary. See this resource to learn more about run-length encoding (RLE). (https://iq.opengenus.org/run-length-encoding/) 
+"counts" Each segment mask data object is encoded by run length and stored in this dictionary. See this resource to learn more about run-length encoding (RLE). (https://iq.opengenus.org/run-length-encoding/) 
