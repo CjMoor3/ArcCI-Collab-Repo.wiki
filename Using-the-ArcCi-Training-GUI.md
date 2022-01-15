@@ -23,4 +23,4 @@ Whereas the image cropping phase is simple, the segment classification phase is 
 2 ) Change segmentation parameters (Gauss Sigma, Feature Separation) to accurately segment image features.
 3 ) Select segments and use classification buttons to either annotate the segment with a classification or leave it blank.
 4 ) Save data, passing all user classifications to the dataset.
-***NOTE*** Data must be saved before it is represented in the training GUI's target dataset - pressing "Save as" bypasses the target dataset and prompts the user to create a new one which they name.
+***NOTE*** Data must be saved before it is represented in the training GUI's target dataset - pressing "Save as" bypasses the target dataset and prompts the user to create a new target dataset which they name.
