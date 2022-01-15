@@ -5,7 +5,7 @@ The GUI has two viewing windows – the one on the left is known as the “Image
 
 
 TODO: ADD IMAGES OF TRAINING GUI
-# See our tutorial on Youtube
+# See our tutorial on YouTube
 
 # Training Data Collection Process
 While the processes of image cropping and classification can be done in any order to achieve quality results, it is recommended that the overall process of data collection be split up into two distinct phases. The first of which we call the “Image Cropping Phase” and it involves cropping as many high-quality 256x256 image samples as possible from a given image, and then moving on to the next image to do the same. The second we call the “Classification Phase” and it involves using a folder full of 256x256 images created in the Cropping Phase to create segmentation masks for training by re-drawing image segments to be as distinct as possible, and then classifying those segments with the Classification Buttons. Understanding these tasks as independent provides the ability to delegate image cropping to a team member while another team member classifies segments on cropped images- saving an immense amount of time and allowing for the creation of many high-quality samples as a result.
