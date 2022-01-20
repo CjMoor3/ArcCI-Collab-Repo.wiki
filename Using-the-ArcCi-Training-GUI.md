@@ -8,7 +8,9 @@ TODO: ADD IMAGES OF TRAINING GUI
 # See our tutorial on YouTube
 
 # Training Data Collection Process
-While the processes of image cropping and classification can be done in any order to achieve quality results, it is recommended that the overall process of data collection be split up into two distinct phases. The first of which we call the “Image Cropping Phase” and it involves cropping as many high-quality 256x256 image samples as possible from a given image, and then moving on to the next image to do the same. The second we call the “Classification Phase” and it involves using a folder full of 256x256 images created in the Cropping Phase to create segmentation masks for training by re-drawing image segments to be as distinct as possible, and then classifying those segments with the Classification Buttons. Understanding these tasks as independent provides the ability to delegate image cropping to a team member while another team member classifies segments on cropped images- saving an immense amount of time and allowing for the creation of many high-quality samples as a result.
+While the processes of image cropping and classification can be done in any order to achieve quality results, it is recommended that the overall process of data collection be split up into two distinct phases. The first of which we call the “Image Cropping Phase” and it involves cropping as many high-quality 256x256 image samples as possible from a folder full of larger images. The second we call the “Classification Phase” and it involves using a folder full of 256x256 images created in the cropping phase to create segmentation masks for training by re-drawing image segments to be as distinct as possible, and then classifying those segments with the classification buttons. Understanding these tasks as independent provides the ability to delegate image cropping to a team member while another team member classifies segments on cropped images- saving an immense amount of time and allowing for the creation of many high-quality samples as a result.
+
+***It is recommended that a storage method be shared to speed up file transfer between users. A network drive or cloud is ideal for data transfer efficiency in this case; whereas external USB drives traded between users are possibly efficient- they pose a data integrity risk due to the possibility of loss, damage, or corruption. Sending data through email or another communication platform that compresses files or has file size limits is discouraged.***
 
 # Image Cropping Phase
 
@@ -30,7 +32,7 @@ If you have completed the image cropping phase and intend to classify the images
 If you are classifying images cropped by another user:
 
 
-***It is recommended that a storage method be shared to speed up file transfer between users. A network drive or cloud is ideal for data transfer efficiency in this case; whereas external USB drives traded between users are possibly efficient- they pose a data integrity risk due to the possibility of loss, damage, or corruption. Sending data through email or another communication platform that compresses files or has file size limits is discouraged.***
+
 
 1) Ensure images sent by the other user are 256x256 pixels. If so, continue if not- please perform the image cropping phase (seen above) on these images before moving to the next step.
 2) is used If your images were received in the form of a .zip, right-click the received folder in your file viewer and choose to extract the files before moving them into the GUI read folder.
