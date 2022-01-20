@@ -18,9 +18,12 @@ The goal of this phase is to collect an image folder with large quantities of 25
 
 # Segment Classification Phase
 
-Whereas the image cropping phase is simple, the segment classification phase is considerably more involved. It is recommended that the user reference the video tutorial for this section, at least until they are comfortable with this phase. The user will follow these steps:
-1 ) Change training GUI read folder to folder with 256x256 images created in the image cropping phase to allow the GUI to access these new images.
-2 ) Change segmentation parameters (Gauss Sigma, Feature Separation) to accurately segment image features.
-3 ) Select segments and use classification buttons to either annotate the segment with a classification or leave it blank.
-4 ) Save data, passing all user classifications to the dataset.
+Whereas the image cropping phase is simple, the segment classification phase is considerably more involved. It is recommended that the user reference the video tutorial for this section, at least until they are comfortable with this phase. 
+
+If the user has recently completed the image cropping phase:
+1) Close the training GUI if it is still open. \n
+2 ) Move the 256x256 images that were created in the image cropping phase from the GUI write folder into the GUI read folder.
+3 ) Change segmentation parameters (Gauss Sigma, Feature Separation) to accurately segment image features.
+4 ) Select segments and use classification buttons to either annotate the segment with a classification or leave it blank.
+5 ) Save data, passing all user classifications to the dataset.
 ***NOTE*** Data must be saved before it is represented in the training GUI's target dataset - pressing "Save as" bypasses the target dataset and prompts the user to create a new target dataset which they name.
