@@ -27,14 +27,16 @@ If you have completed the image cropping phase and intend to classify the images
 2) Move the 256x256 images that were created in the image cropping phase from the GUI write folder into the GUI read folder and initialize those images.
 3) Change segmentation parameters (Gauss Sigma, Feature Separation) to accurately segment image features.
 4) Select segments and use classification buttons to either annotate the segment with a classification or leave it blank.
-5) Save data, passing all user classifications to the dataset.
+5) ***Save data***, passing all user classifications to the dataset.
 
 If you are classifying images cropped by another user:
 1) Ensure images sent by the other user are 256x256 pixels. If so, continue if not- please perform the image cropping phase (seen above) on these images before moving to the next step.
 2) Move images sent by the other user into the GUI read folder, and initialize those images.
 3) Change segmentation parameters (Gauss Sigma, Feature Separation) to accurately segment image features.
 4) Select segments and use classification buttons to either annotate the segment with a classification or leave it blank.
-5) Save data, passing all user classifications to the dataset.
+5) ***Save data***, passing all user classifications to the dataset.
+
+At this point, the data should have been transformed from raw satellite images of varying sizes to images of size 256x256, to classification masks saved in COCO files with the .json extension. The segment classification phase should end when you have exhausted all 256x256 images to classify, in which case you should create or seek out more images of that size to be made in the image cropping phase. The last index in the image read queue is linked to the first index, meaning images are cycled between, and never moved from or within the queue. This will require users to be aware of which image they are classifying, and be able to check the COCO data to ensure that ***no image is classified twice***.
 
 
 ***NOTE*** Data must be saved before it is represented in the training GUI's target dataset - pressing "Save as" bypasses the target dataset and prompts the user to create a new target dataset which they name.
