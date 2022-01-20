@@ -28,7 +28,10 @@ If you have completed the image cropping phase and intend to classify the images
 5) Save data, passing all user classifications to the dataset.
 
 If you are classifying images cropped by another user:
+
+
 ***It is recommended that a storage method be shared to speed up file transfer between users. A network drive or cloud is ideal for data transfer efficiency in this case; whereas external USB drives traded between users are possibly efficient- they pose a data integrity risk due to the possibility of loss, damage, or corruption. Sending data through email or another communication platform that compresses files or has file size limits is discouraged.***
+
 1) Ensure images sent by the other user are 256x256 pixels. If so, continue if not- please perform the image cropping phase (seen above) on these images before moving to the next step.
 2) is used If your images were received in the form of a .zip, right-click the received folder in your file viewer and choose to extract the files before moving them into the GUI read folder.
 
