@@ -20,10 +20,18 @@ The goal of this phase is to collect an image folder with large quantities of 25
 
 Whereas the image cropping phase is simple, the segment classification phase is considerably more involved. It is recommended that the user reference the video tutorial for this section, at least until they are comfortable with this phase. 
 
-If the user has recently completed the image cropping phase:
+If you have completed the image cropping phase and intend to classify the images you have created:
 1) Close the training GUI if it is still open.
 2) Move the 256x256 images that were created in the image cropping phase from the GUI write folder into the GUI read folder.
 3) Change segmentation parameters (Gauss Sigma, Feature Separation) to accurately segment image features.
 4) Select segments and use classification buttons to either annotate the segment with a classification or leave it blank.
 5) Save data, passing all user classifications to the dataset.
+
+If you are classifying images cropped by another user:
+***It is recommended that a storage method be shared to speed up file transfer between users. A network drive or cloud is ideal for data transfer efficiency in this case; whereas external USB drives traded between users are possibly efficient- they pose a data integrity risk due to the possibility of loss, damage, or corruption. Sending data through email or another communication platform that compresses files or has file size limits is discouraged.***
+1) Ensure images sent by the other user are 256x256 pixels. If so, continue if not- please perform the image cropping phase (seen above) on these images before moving to the next step.
+2) is used If your images were received in the form of a .zip, right-click the received folder in your file viewer and choose to extract the files before moving them into the GUI read folder.
+
+
+
 ***NOTE*** Data must be saved before it is represented in the training GUI's target dataset - pressing "Save as" bypasses the target dataset and prompts the user to create a new target dataset which they name.
