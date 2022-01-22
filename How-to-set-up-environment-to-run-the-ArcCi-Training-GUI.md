@@ -1,6 +1,6 @@
 # How to set up environment required to run the ArcCi Training GUI
 
-The ArcCi Training GUI requires a certain set of packages installed on the users environment before the code will run properly. This page contains step by step instructions on how to set up the Python environment required for the ArcCi Training GUI.
+The ArcCi Training GUI requires a certain set of packages installed on the users environment before the code will run properly. This page contains step by step instructions on how to set up the Python environment required for the ArcCi Training GUI. This tutorial also assumes you already have git installed, if you do not have git installed, [please visit this page](https://github.com/git-guides/install-git) for instructions to install git.
 
 **If you haven't already, we recommend having the git repository cloned in a directory of your choice. [How to clone a git repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)**
 
