@@ -1,1 +1,0 @@
-[How to set up environment to run the ArcCi Training GUI](https://github.com/CjMoor3/ArcCI-Collab-Repo/wiki/How-to-set-up-environment-to-run-the-ArcCi-Training-GUI)
