@@ -1,5 +1,5 @@
 # Welcome to the ArcCi Training GUI wiki!
-[![Installation and Tutorial](https://i9.ytimg.com/vi/91werCjP8GA/mq1.jpg?sqp=CKTuzY8G&rs=AOn4CLDaQfdAqi4swqC5uiqqwFanuG5anA)](https://www.youtube.com/watch?v=91werCjP8GA)
+[![Installation and Tutorial](https://i9.ytimg.com/vi/91werCjP8GA/mq1.jpg?sqp=CJT-z48G&rs=AOn4CLAj-0H518sakblZL5jlX9yiOl6VAQ)](https://www.youtube.com/watch?v=91werCjP8GA)
 
  ^^Click above to check out our instructional videos on Youtube. ^^
 
