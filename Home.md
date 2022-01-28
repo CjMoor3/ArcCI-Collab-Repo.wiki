@@ -1,5 +1,6 @@
 # Welcome to the ArcCi Training GUI wiki!
-https://www.youtube.com/watch?v=91werCjP8GA
+[![Installation and Tutorial](https://i9.ytimg.com/vi/91werCjP8GA/mq2.jpg?sqp=CKTuzY8G&rs=AOn4CLCJg_Pt5400uHjvsLHkyneUVjUjvQ)](https://www.youtube.com/watch?v=91werCjP8GA)
+
 Check out our instructional videos on Youtube.
 
 ## 1: [How to set up an environment to run the ArcCi Training GUI](https://github.com/CjMoor3/ArcCI-Collab-Repo/wiki/How-to-set-up-environment-to-run-the-ArcCi-Training-GUI)
